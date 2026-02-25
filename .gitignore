@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+/ONPE/
+/RENIEC/
+/CONSEJO_EJECUTIVO_DEL_PODER_JUDICIAL/
+/CORTE_SUPREMA_DE_JUSTICIA/
+/CORTES_SUPERIORES_DE_JUSTICIA/
+/JURADO_NACIONAL_DE_ELECCIONES/
+/JURADO_ELECTORAL_ESPECIAL/
+/TRIBUNAL_CONSTITUCIONAL/
